@@ -49,10 +49,10 @@ Epoch 00030: val_loss improved from 0.15921 to 0.12676, saving model to weights-
 ## Learning Curves
 The training process continues for 30 epochs each with 165 iterations and the ultimate training accuracy has been found to be 98.66%. It could be observed that the validation process also follows the same curve with an end accuracy of 98.43%; hence, there is no overfitting problem. These accuracies have been accomplished with an input image of size 120×150 pixels. With the highest loss of 11.35 during first epoch, the classifier has managed to minimize it up to 0.12 at the end of 30th epoch.
 <p align="center">
-  <img src="https://github.com/rimshasaeed/Automated-Eye-Cancer-Detection/blob/main/performance.jpg", alt="learning curves" width="50%" height="50%">
+  <img src="performance.jpg" alt="learning curves" width="50%" height="50%">
 </p>
 
 ## Predictions
 <p align="center">
-  <img src="https://github.com/rimshasaeed/Automated-Eye-Cancer-Detection/blob/main/predictions.png", alt="unseen predictions">
+  <img src="predictions.png" alt="unseen predictions">
 </p>
